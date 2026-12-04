@@ -114,8 +114,22 @@ Copy `.env.example` to `.env` (or export the variables). Both are optional:
 
 ## Screenshots
 
-_TODO for submission: add 2-4 screenshots/GIFs of a terminal run and the
-rendered memo._
+Terminal run — `python3 agent.py BONK` (real run, 2026-12-04):
+
+![Terminal run](demo/shot-1.png)
+
+Verdict flags and Solana onchain checks from the generated memo:
+
+![Risk flags](demo/shot-2.png)
+
+Sources section — every API call logged with URL, timestamp and status:
+
+![Sources](demo/shot-3.png)
+
+A ≤3-minute demo video (`demo/demo.mp4`, 121.5s, 1080p) walks through a
+ticker run, a mint-address run, the risk flags, the sources section and the
+`--json` output. See [`demo/DEMO-NOTES.md`](demo/DEMO-NOTES.md) for segment
+timestamps.
 
 ## License
 
